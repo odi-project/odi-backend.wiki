@@ -4,4 +4,4 @@
 - [API 명세서](https://github.com/odi-project/odi-backend/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C) 
 
 ## 🧠 Backend
-- [`CLOVA Studio` Function calling](#)
+- [`CLOVA Studio` Function calling](https://github.com/odi-project/odi-backend/wiki/CLOVA-Studio-%E2%80%90-Function-Calling)
