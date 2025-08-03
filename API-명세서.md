@@ -1,4 +1,4 @@
-<html><head></head><body><p>물론입니다! 아래는 위 API 명세서를 마크다운 형식으로 정리한 내용입니다:</p>
+
 <hr>
 <h1>📘 API 명세서 (Markdown)</h1>
 <h2>✅ 공통 정보</h2>
@@ -49,4 +49,3 @@
 
 
 <hr>
-<p>필요하시면 이 내용을 <code inline="">.md</code> 파일로도 제공해드릴 수 있어요.</p></body></html>
