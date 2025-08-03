@@ -1,4 +1,9 @@
 ## CLOVA Studio Function calling
+> [참고자료](https://clova.ai/tech-blog/skill-function-calling)
+
+<img width="860" height="844" alt="image" src="https://github.com/user-attachments/assets/36d0531a-fcd2-463a-b00d-dfb5a5f69d0d" />
+
+
 - CLOVA Studio의 Function Calling은 AI가 사용자의 질문을 이해해 적절한 외부 함수를 자동으로 호출하고, 결과를 바탕으로 자연어로 응답해주는 서비스입니다.
 - “서울 날씨 알려줘” → AI가 get_weather() 함수 호출 → 날씨 API 호출 → “서울은 맑고 27도입니다.” 라고 응답.
 - 즉, 질문만 던지면 AI가 알아서 API까지 호출해 대답해주는 지능형 인터페이스입니다.
