@@ -40,4 +40,22 @@ public class GlobalExceptionHandler {
 
 ### WebClient 쪽 필수 설정
 ```java
+webClient.post().uri("/api/v1/chat/simple")
+  .bodyValue(req)
+  .retrieve()
+  // 4xx/5xx → 표준 예외로
+  .onStatus(HttpStatusCode::isError, resp -> resp.createException())
+  .bodyToMono(ExternalChatRes.class)
+  // 200이라도 실패 바디면 예외 승격
+  .flatMap(res -> res.isSuccess() ? Mono.just(res)
+                                  : Mono.error(new ExternalApiException("논리 실패", res)))
+  // MVC 경계에서 block
+  .block(Duration.ofSeconds(5));
+
 ```
+
+### 정리
+-  전역 예외 핸들러는 동기 ResponseEntity 반환
+-  WebClientResponseException / WebClientRequestException 전용 핸들러 포함
+-  “200 + 바디 실패”는 서비스/클라이언트에서 커스텀 예외로 승격
+-  컨트롤러에 @Valid 사용 시, 검증 실패는 외부 호출 전에 400 응답
