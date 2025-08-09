@@ -52,16 +52,6 @@
 
 <html><head></head><body><h1>오디(ODI) API 명세서 📋</h1>
 <p>오늘 어디 갈까를 도와주는 맞춤형 추천 서비스 API</p>
-<h2>📖 목차</h2>
-<ul>
-<li><a href="https://claude.ai/chat/6f1e3787-2b34-44d4-b5ea-4c1334da30df#%EA%B8%B0%EB%B3%B8-%EC%A0%95%EB%B3%B4">기본 정보</a></li>
-<li><a href="https://claude.ai/chat/6f1e3787-2b34-44d4-b5ea-4c1334da30df#%EC%9D%B8%EC%A6%9D">인증</a></li>
-<li><a href="https://claude.ai/chat/6f1e3787-2b34-44d4-b5ea-4c1334da30df#%EC%97%90%EB%9F%AC-%EC%B2%98%EB%A6%AC">에러 처리</a></li>
-<li><a href="https://claude.ai/chat/6f1e3787-2b34-44d4-b5ea-4c1334da30df#%EB%A9%94%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-api">메인 페이지 API</a></li>
-<li><a href="https://claude.ai/chat/6f1e3787-2b34-44d4-b5ea-4c1334da30df#%EC%9C%A0%ED%98%95-%EC%84%A0%ED%83%9D-%ED%8E%98%EC%9D%B4%EC%A7%80-api">유형 선택 페이지 API</a></li>
-<li><a href="https://claude.ai/chat/6f1e3787-2b34-44d4-b5ea-4c1334da30df#%EC%B6%94%EC%B2%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-api">추천 서비스 API</a></li>
-<li><a href="https://claude.ai/chat/6f1e3787-2b34-44d4-b5ea-4c1334da30df#%EC%9C%84%EC%B9%98--%EB%82%A0%EC%94%A8-api">위치 &amp; 날씨 API</a></li>
-</ul>
 <hr>
 <h2>🌐 기본 정보</h2>
 <p><strong>Base URL</strong>: <code>https://api.odi-app.com/v1</code><br>
