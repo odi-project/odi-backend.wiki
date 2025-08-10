@@ -42,6 +42,8 @@
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/4c1bded4-9076-4d5c-aa5d-c3e8b6ccc2ca" />
 
+### 인프라 구조
+[🔗 자세히 보기](https://github.com/odi-project/odi-backend/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%A1%B0)
 
 ---
 ### 주요 기능 소개
