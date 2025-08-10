@@ -11,6 +11,7 @@
 - [`CLOVA Studio` Function calling](https://github.com/odi-project/odi-backend/wiki/CLOVA-Studio-%E2%80%90-Function-Calling)
 - [[Spring MVC, WebFlux 비교]]
 - [[Spring MVC로 돌고, 외부 호출에만 WebClient(WebFlux 클라이언트) 를 쓰는 구조에서의 전역 예외 처리 방법]]
+- [[핵사고날 아키텍처]]
 
 ## 💾 Infra (Naver Cloud Platform)
 - [#](#)
