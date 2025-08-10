@@ -29,3 +29,35 @@
 🌦️ 감정형 캐릭터 – 날씨에 따라 달라지는 오디 캐릭터로 정보 전달을 직관적으로<br>
 🧭 빠른 결정 도움 – 오늘 어디 갈지 고민할 시간 없이 추천받고 바로 결정!<br>
 
+
+---
+### 주요 기능 소개
+#### 1. 메인 페이지 (`CLOVA AI 사용`)
+> 🤖 AI 인삿말과 🌤 실시간 날씨, 📍 맞춤 장소 추천을 한눈에 확인하는 시작 화면
+
+<img width="350"  src="https://github.com/user-attachments/assets/0e2dfc91-8b42-4212-9d5d-eaff8c44ef4a" />
+
+#### 2. 서비스 가이드 페이지
+> 📖 오디와 함께하는 위치 추천 서비스 사용법을 간단하고 친절하게 안내
+
+<img width="350"  src="https://github.com/user-attachments/assets/dccce6b9-f19a-4729-9b51-11cc5b5419c6" />
+
+#### 3. 유형 선택 페이지
+> 🍽 식당 또는 🏞 장소 중 오늘의 추천 유형을 선택하는 맞춤 탐색 시작점
+
+<img width="350"  src="https://github.com/user-attachments/assets/c747db42-192a-49ed-9cbd-72628e5aefba" />
+
+#### 4. 장소 추천 상세 페이지 (`CLOVA AI 사용`)
+> 🏖 날씨·위치 기반의 오늘 가기 좋은 장소를 디테일하게 소개
+
+<img width="350"  src="https://github.com/user-attachments/assets/ec6937d1-b29c-4519-b528-fea6b988a90e" />
+
+#### 5. 식당 추천 상세 페이지 (`CLOVA AI 사용`)
+> 🍜 오늘 날씨와 위치에 꼭 맞는 식당 정보를 상세하게 제공
+
+<img width="350"  src="https://github.com/user-attachments/assets/e7027775-a40c-4809-a8ea-dbd76be2e5ce" />
+
+
+
+
+
