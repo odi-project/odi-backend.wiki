@@ -29,6 +29,13 @@
 🌦️ 감정형 캐릭터 – 날씨에 따라 달라지는 오디 캐릭터로 정보 전달을 직관적으로<br>
 🧭 빠른 결정 도움 – 오늘 어디 갈지 고민할 시간 없이 추천받고 바로 결정!<br>
 
+### 기술 스택
+|카테고리|기술|
+|-|-|
+|Frontend|TypeScript, Next.js, Zustand, TanStack Query|
+|Backend (API Server)|Java, Spring Boot, WebClient|
+|Backend (AI Server)|Python, FastAPI, CLOVA Studio|
+|Deployment|Naver Cloud Platform (NCloud Kubernetes Service)|
 
 ---
 ### 주요 기능 소개
@@ -56,7 +63,6 @@
 > 🍜 오늘 날씨와 위치에 꼭 맞는 식당 정보를 상세하게 제공
 
 <img width="350"  src="https://github.com/user-attachments/assets/e7027775-a40c-4809-a8ea-dbd76be2e5ce" />
-
 
 
 
