@@ -20,4 +20,4 @@
 - [[핵사고날 아키텍처]]
 
 ## 💾 Infra (Naver Cloud Platform)
-- [#](#)
+- [[인프라 구조]]
