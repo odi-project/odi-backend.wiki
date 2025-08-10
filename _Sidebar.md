@@ -1,4 +1,7 @@
 ## 🚀 오디(오늘어디)
+`🚧 오디, 지금 CLOVA AI로 열심히 개발 중입니다 — 곧 여러분을 만나러 갑니다!`
+
+
 - [서비스 소개](https://github.com/odi-project/odi-backend/wiki)
 - [사용자 스토리](https://github.com/odi-project/odi-backend/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC)
 - [기능 리스트](https://github.com/odi-project/odi-backend/wiki/%EA%B8%B0%EB%8A%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
