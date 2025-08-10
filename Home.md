@@ -38,7 +38,7 @@
 |Deployment|Naver Cloud Platform (NCloud Kubernetes Service)|
 
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/2d132a34-4fef-4fc2-9d6b-b6e7ee4aabdb" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/6095e9b8-adee-4a91-922e-62aa33349bf1" />
 
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/4c1bded4-9076-4d5c-aa5d-c3e8b6ccc2ca" />
 
