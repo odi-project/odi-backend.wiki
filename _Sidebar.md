@@ -21,3 +21,4 @@
 
 ## 💾 Infra (Naver Cloud Platform)
 - [[인프라 구조]]
+- [[🚀 도메인 구매 후, 카페24 DNS vs 네이버클라우드 DNS 어떤 걸 써야 할까?]]
